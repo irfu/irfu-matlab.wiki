@@ -18,12 +18,12 @@ All examples can be reconstructed directly after installing *irfu-matlab* and ru
 
 #### Cold plasma dispersion relation ####
 [irf_disp_surf](https://github.com/irfu/irfu-matlab/blob/master/irf/irf_disp_surf.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/disp_relation.png|alt=Dispersion relation plot|width=400px]]
+[[img/disp_relation.png|alt=Dispersion relation plot|width=400px]]
 Dispersion surfaces can be plotted for different plasma parameters and colored depending on polarization, E/B, ellipticity...
 
 #### Plasma wave movies ####
 [irf_plasma_wave_visualization](https://github.com/irfu/irfu-matlab/blob/master/irf/irf_plasma_wave_visualization.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/alfven_shear45.gif|alt=Alfven shear plot|width=400px]]
+[[img/alfven_shear45.gif|alt=Alfven shear plot|width=400px]]
 Example shows shear Alfvén wave propagating at 45 degree angle. 
 
 
@@ -31,25 +31,25 @@ Example shows shear Alfvén wave propagating at 45 degree angle.
 
 #### Cluster location ####
 [c_pl_sc_conf_xyz](https://github.com/irfu/irfu-matlab/blob/master/mission/cluster/c_pl_sc_conf_xyz.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/cluster_position.png|alt=Cluster location plot|width=400px]]
+[[img/cluster_position.png|alt=Cluster location plot|width=400px]]
 Location can be shown in different formats - 2D, 3D, relative/absolute.
 
 #### Cluster separation during mission ####
 [Example_Cluster_separation](https://github.com/irfu/irfu-matlab/blob/master/plots/Example_Cluster_separation_during_mission.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/Cluster_separation.png|alt=Cluster separation plot|width=400px]]
+[[img/Cluster_separation.png|alt=Cluster separation plot|width=400px]]
 Distance between two Cluster spacecraft is shown using the colors of both spacecraft
 
 #### Cluster data example 1 ####
 [Example_1](https://github.com/irfu/irfu-matlab/blob/master/plots/Example_1.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/Example_1.png|alt=Cluster data example 1 plot|width=400px]]
+[[img/Example_1.png|alt=Cluster data example 1 plot|width=400px]]
 
 #### Cluster data example 2 ####
 [Example_2](https://github.com/irfu/irfu-matlab/blob/master/plots/Example_2.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/Example_2.png|alt=Cluster data example 2 plot|width=400px]]
+[[img/Example_2.png|alt=Cluster data example 2 plot|width=400px]]
 
 #### Cluster data example 3 ####
 [Example_3](https://github.com/irfu/irfu-matlab/blob/master/plots/Example_3.m)
-[[https://github.com/irfu/irfu-matlab.wiki/blob/master/img/Example_3.png|alt=Cluster data example 3 plot|width=400px]]
+[[img/Example_3.png|alt=Cluster data example 3 plot|width=400px]]
 
 
 This page is also available, in part, at [https://sites.google.com/site/irfumatlab/](https://sites.google.com/site/irfumatlab/).
